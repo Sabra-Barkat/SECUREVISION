@@ -1,0 +1,34 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables and local secrets
+.env
+
+# Local SQLite database and logs
+securevision.db
+*.db
+logs/
+*.log
+
+# Generated user reports and private uploads (keep synthetic sample data)
+reports/*.csv
+reports/*.pdf
+!reports/.gitkeep
+data/uploads/
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ubuntu virtual environment
+.venv-ubuntu/

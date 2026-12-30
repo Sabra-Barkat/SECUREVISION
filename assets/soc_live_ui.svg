@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="SECUREVISION Obsidian Cyber Live SOC UI Preview">
+  <defs>
+    <linearGradient id="canvasGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121B"/>
+      <stop offset="100%" stop-color="#101820"/>
+    </linearGradient>
+    <linearGradient id="radarSweep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#20D6C7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#20D6C7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#20D6C7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#20D6C7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="1200" height="470" rx="18" fill="url(#canvasGrad)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="0" y="0" width="1200" height="48" rx="18" fill="#131F2B"/>
+  <rect x="0" y="30" width="1200" height="18" fill="#131F2B"/>
+  <line x1="0" y1="48" x2="1200" y2="48" stroke="#334155" stroke-width="1"/>
+  <circle cx="28" cy="24" r="5.5" fill="#FF647C"/>
+  <circle cx="48" cy="24" r="5.5" fill="#FFB454"/>
+  <circle cx="68" cy="24" r="5.5" fill="#36D6A0"/>
+  <text x="96" y="29" fill="#F1F5F9" font-size="13.5" font-weight="700" letter-spacing="1.2" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    SECUREVISION SOC • OBSIDIAN CYBER TELEMETRY
+  </text>
+  <rect x="985" y="13" width="190" height="22" rx="11" fill="#101820" stroke="#20D6C7" stroke-opacity="0.45"/>
+  <circle cx="1003" cy="24" r="4" fill="#36D6A0">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1016" y="28" fill="#20D6C7" font-size="11.5" font-weight="600" font-family="Consolas, 'Courier New', monospace">SQLITE • LIVE MONITOR</text>
+
+  <!-- LEFT COLUMN: Radar + Live Threat Rules Feed -->
+  <rect x="24" y="68" width="540" height="378" rx="14" fill="#1B2838" stroke="#334155" stroke-width="1.2"/>
+  <text x="44" y="96" fill="#20D6C7" font-size="12" font-weight="700" letter-spacing="1.8" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    DEFENSIVE THREAT RADAR &amp; ALERT STREAM
+  </text>
+
+  <!-- Radar Circle -->
+  <g transform="translate(132, 200)">
+    <circle cx="0" cy="0" r="76" fill="#101820" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#334155" stroke-width="1"/>
+    <line x1="-76" y1="0" x2="76" y2="0" stroke="#334155" stroke-width="1" stroke-opacity="0.6"/>
+    <line x1="0" y1="-76" x2="0" y2="76" stroke="#334155" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- Rotating sweep wedge -->
+    <g>
+      <path d="M0 0 L76 0 A76 76 0 0 0 53.7 -53.7 Z" fill="url(#radarSweep)"/>
+      <line x1="0" y1="0" x2="76" y2="0" stroke="#20D6C7" stroke-width="2"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Blips -->
+    <circle cx="34" cy="-26" r="4.5" fill="#FF647C">
+      <animate attributeName="r" values="3.5;7;3.5" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.45;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-40" cy="22" r="4" fill="#FFB454">
+      <animate attributeName="r" values="3;6.5;3" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="18" cy="44" r="4" fill="#36D6A0"/>
+    <circle cx="0" cy="0" r="4.5" fill="#20D6C7"/>
+  </g>
+  <text x="132" y="298" text-anchor="middle" fill="#94A3B8" font-size="11.5" font-family="Consolas, monospace">6 Rules Active • 15m Window</text>
+
+  <!-- Alert Feed Cards on Right side of Left Panel -->
+  <g transform="translate(230, 118)">
+    <!-- Alert 1 -->
+    <rect x="0" y="0" width="314" height="68" rx="10" fill="#101820" stroke="#FF647C" stroke-opacity="0.55">
+      <animate attributeName="stroke-opacity" values="0.35;0.9;0.35" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="12" y="12" width="70" height="20" rx="10" fill="#FF647C" fill-opacity="0.18" stroke="#FF647C" stroke-opacity="0.6"/>
+    <text x="47" y="26" text-anchor="middle" fill="#FF647C" font-size="10.5" font-weight="700" font-family="Consolas, monospace">CRITICAL</text>
+    <text x="92" y="26" fill="#F1F5F9" font-size="12.5" font-weight="700" font-family="'Segoe UI', sans-serif">Rule 5: Fail → Success</text>
+    <text x="12" y="50" fill="#94A3B8" font-size="11.5" font-family="Consolas, monospace">198.51.100.25 • sara • 4 fails</text>
+
+    <!-- Alert 2 -->
+    <rect x="0" y="80" width="314" height="68" rx="10" fill="#101820" stroke="#FFB454" stroke-opacity="0.55">
+      <animate attributeName="stroke-opacity" values="0.35;0.85;0.35" dur="2.8s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="12" y="92" width="54" height="20" rx="10" fill="#FFB454" fill-opacity="0.18" stroke="#FFB454" stroke-opacity="0.6"/>
+    <text x="39" y="106" text-anchor="middle" fill="#FFB454" font-size="10.5" font-weight="700" font-family="Consolas, monospace">HIGH</text>
+    <text x="76" y="106" fill="#F1F5F9" font-size="12.5" font-weight="700" font-family="'Segoe UI', sans-serif">Rule 1: Repeated Failures</text>
+    <text x="12" y="130" fill="#94A3B8" font-size="11.5" font-family="Consolas, monospace">192.168.10.45 • 6 attempts / 7m</text>
+
+    <!-- Alert 3 -->
+    <rect x="0" y="160" width="314" height="68" rx="10" fill="#101820" stroke="#9B8CFF" stroke-opacity="0.5">
+      <animate attributeName="stroke-opacity" values="0.3;0.8;0.3" dur="3.2s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="12" y="172" width="64" height="20" rx="10" fill="#9B8CFF" fill-opacity="0.18" stroke="#9B8CFF" stroke-opacity="0.6"/>
+    <text x="44" y="186" text-anchor="middle" fill="#9B8CFF" font-size="10.5" font-weight="700" font-family="Consolas, monospace">MEDIUM</text>
+    <text x="86" y="186" fill="#F1F5F9" font-size="12.5" font-weight="700" font-family="'Segoe UI', sans-serif">Rule 3: Unusual Volume</text>
+    <text x="12" y="210" fill="#94A3B8" font-size="11.5" font-family="Consolas, monospace">203.0.113.77 • 22 total events</text>
+
+    <!-- Review Action Pill -->
+    <rect x="0" y="242" width="314" height="58" rx="10" fill="#0E1D2B" stroke="#20D6C7" stroke-opacity="0.4"/>
+    <text x="16" y="267" fill="#20D6C7" font-size="12" font-weight="700" font-family="'Segoe UI', sans-serif">Human-in-the-Loop Triage</text>
+    <text x="16" y="286" fill="#94A3B8" font-size="11" font-family="'Segoe UI', sans-serif">Alerts require review • No auto-blocking</text>
+    <rect x="234" y="256" width="68" height="26" rx="8" fill="#20D6C7">
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="268" y="273" text-anchor="middle" fill="#0B1218" font-size="11" font-weight="800" font-family="'Segoe UI', sans-serif">REVIEW</text>
+  </g>
+
+  <!-- RIGHT COLUMN TOP: 3 Animated KPI Cards -->
+  <g transform="translate(584, 68)">
+    <!-- KPI 1 -->
+    <rect x="0" y="0" width="186" height="96" rx="14" fill="#1B2838" stroke="#334155" stroke-width="1.2"/>
+    <text x="18" y="28" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1" font-family="'Segoe UI', sans-serif">TOTAL ATTEMPTS</text>
+    <text x="18" y="66" fill="#20D6C7" font-size="30" font-weight="800" font-family="Consolas, monospace">64</text>
+    <text x="18" y="84" fill="#36D6A0" font-size="11" font-family="'Segoe UI', sans-serif">● Validated in SQLite</text>
+
+    <!-- KPI 2 -->
+    <rect x="203" y="0" width="186" height="96" rx="14" fill="#1B2838" stroke="#334155" stroke-width="1.2"/>
+    <text x="221" y="28" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1" font-family="'Segoe UI', sans-serif">SUCCESS RATE</text>
+    <text x="221" y="66" fill="#36D6A0" font-size="30" font-weight="800" font-family="Consolas, monospace">71.9%</text>
+    <text x="221" y="84" fill="#94A3B8" font-size="11" font-family="'Segoe UI', sans-serif">46 success / 18 failed</text>
+
+    <!-- KPI 3 -->
+    <rect x="406" y="0" width="186" height="96" rx="14" fill="#1B2838" stroke="#334155" stroke-width="1.2"/>
+    <text x="424" y="28" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1" font-family="'Segoe UI', sans-serif">SECURITY ALERTS</text>
+    <text x="424" y="66" fill="#FFB454" font-size="30" font-weight="800" font-family="Consolas, monospace">5</text>
+    <text x="424" y="84" fill="#FFB454" font-size="11" font-family="'Segoe UI', sans-serif">▲ Pending analyst review</text>
+  </g>
+
+  <!-- RIGHT COLUMN MIDDLE: Animated Donut + Bar Chart -->
+  <g transform="translate(584, 182)">
+    <!-- Donut Card -->
+    <rect x="0" y="0" width="230" height="150" rx="14" fill="#1B2838" stroke="#334155" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#F1F5F9" font-size="12.5" font-weight="700" font-family="'Segoe UI', sans-serif">Login Distribution</text>
+    <g transform="translate(66, 86)">
+      <circle cx="0" cy="0" r="36" fill="none" stroke="#101820" stroke-width="14"/>
+      <circle cx="0" cy="0" r="36" fill="none" stroke="#36D6A0" stroke-width="14" stroke-dasharray="163 226" transform="rotate(-90)">
+        <animate attributeName="stroke-dasharray" values="0 226;163 226;163 226" keyTimes="0;0.35;1" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="36" fill="none" stroke="#FF647C" stroke-width="14" stroke-dasharray="63 226" stroke-dashoffset="-163" transform="rotate(-90)">
+        <animate attributeName="stroke-dasharray" values="0 226;63 226;63 226" keyTimes="0;0.35;1" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="5" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700" font-family="Consolas, monospace">71.9%</text>
+    </g>
+    <rect x="122" y="64" width="10" height="10" rx="2" fill="#36D6A0"/>
+    <text x="138" y="73" fill="#94A3B8" font-size="11.5" font-family="'Segoe UI', sans-serif">Success (46)</text>
+    <rect x="122" y="88" width="10" height="10" rx="2" fill="#FF647C"/>
+    <text x="138" y="97" fill="#94A3B8" font-size="11.5" font-family="'Segoe UI', sans-serif">Failed (18)</text>
+
+    <!-- Failed IPs Animated Bar Chart -->
+    <rect x="246" y="0" width="346" height="150" rx="14" fill="#1B2838" stroke="#334155" stroke-width="1.2"/>
+    <text x="264" y="24" fill="#F1F5F9" font-size="12.5" font-weight="700" font-family="'Segoe UI', sans-serif">Failed Logins by IP</text>
+
+    <!-- Bars -->
+    <text x="264" y="54" fill="#94A3B8" font-size="11" font-family="Consolas, monospace">192.168.10.45</text>
+    <rect x="372" y="43" width="190" height="14" rx="4" fill="#101820"/>
+    <rect x="372" y="43" width="168" height="14" rx="4" fill="#FF647C">
+      <animate attributeName="width" values="18;168;168" keyTimes="0;0.3;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="264" y="82" fill="#94A3B8" font-size="11" font-family="Consolas, monospace">10.0.4.88</text>
+    <rect x="372" y="71" width="190" height="14" rx="4" fill="#101820"/>
+    <rect x="372" y="71" width="118" height="14" rx="4" fill="#FFB454">
+      <animate attributeName="width" values="14;118;118" keyTimes="0;0.35;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="264" y="110" fill="#94A3B8" font-size="11" font-family="Consolas, monospace">198.51.100.25</text>
+    <rect x="372" y="99" width="190" height="14" rx="4" fill="#101820"/>
+    <rect x="372" y="99" width="118" height="14" rx="4" fill="#9B8CFF">
+      <animate attributeName="width" values="14;118;118" keyTimes="0;0.4;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="264" y="136" fill="#94A3B8" font-size="11" font-family="Consolas, monospace">192.168.1.15</text>
+    <rect x="372" y="125" width="190" height="14" rx="4" fill="#101820"/>
+    <rect x="372" y="125" width="42" height="14" rx="4" fill="#20D6C7">
+      <animate attributeName="width" values="8;42;42" keyTimes="0;0.45;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- RIGHT COLUMN BOTTOM: Live Animated Activity Wave -->
+  <g transform="translate(584, 348)">
+    <rect x="0" y="0" width="592" height="98" rx="14" fill="#1B2838" stroke="#334155" stroke-width="1.2"/>
+    <text x="18" y="24" fill="#F1F5F9" font-size="12.5" font-weight="700" font-family="'Segoe UI', sans-serif">Hourly Authentication Velocity</text>
+    <text x="456" y="24" fill="#20D6C7" font-size="11" font-family="Consolas, monospace">Peak: 08:00–18:00</text>
+
+    <path d="M24 78 L80 72 L136 52 L192 66 L248 40 L304 58 L360 34 L416 48 L472 62 L528 46 L568 74 L568 86 L24 86 Z" fill="url(#sparkFill)"/>
+    <path id="velPath" d="M24 78 L80 72 L136 52 L192 66 L248 40 L304 58 L360 34 L416 48 L472 62 L528 46 L568 74" fill="none" stroke="#20D6C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="700" stroke-dashoffset="700">
+      <animate attributeName="stroke-dashoffset" values="700;0;0" keyTimes="0;0.45;1" dur="4.5s" repeatCount="indefinite"/>
+    </path>
+    <circle r="4.5" fill="#F1F5F9" stroke="#20D6C7" stroke-width="2">
+      <animateMotion dur="4.5s" repeatCount="indefinite" path="M24 78 L80 72 L136 52 L192 66 L248 40 L304 58 L360 34 L416 48 L472 62 L528 46 L568 74"/>
+    </circle>
+  </g>
+</svg>

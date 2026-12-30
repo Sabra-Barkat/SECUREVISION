@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Pipeline: CSV logs, validate, store, detect, visualize, report"><rect width="1200" height="280" rx="18" fill="#08101d"/><text x="32" y="36" font-size="14" letter-spacing="3" fill="#67e8f9" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">DATA PIPELINE</text><path d="M105 112 H1095" stroke="#2b4a66" stroke-width="3" stroke-dasharray="6 8" fill="none"><animate attributeName="stroke-dashoffset" values="28;0" dur="1s" repeatCount="indefinite"/></path><circle r="6" cy="112" fill="#e0fbff"><animate attributeName="cx" values="105;1095" dur="6s" begin="-0s" repeatCount="indefinite"/></circle><circle r="6" cy="112" fill="#e0fbff"><animate attributeName="cx" values="105;1095" dur="6s" begin="-2s" repeatCount="indefinite"/></circle><circle r="6" cy="112" fill="#e0fbff"><animate attributeName="cx" values="105;1095" dur="6s" begin="-4s" repeatCount="indefinite"/></circle><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3s" begin="-2.4s" repeatCount="indefinite"/>
+<path d="M49 95 L105 123 V177 L49 149 Z" fill="#38bdf8" fill-opacity="0.55"/>
+<path d="M161 95 L105 123 V177 L161 149 Z" fill="#38bdf8" fill-opacity="0.3"/>
+<path d="M105 67 L161 95 L105 123 L49 95 Z" fill="#38bdf8"/>
+<text x="105" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#07111d" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">1</text></g>
+<text x="105" y="218" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">CSV Logs</text>
+<text x="105" y="244" text-anchor="middle" font-size="15" fill="#a9bbd3" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Upload or sample</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3s" begin="-2.0s" repeatCount="indefinite"/>
+<path d="M247 95 L303 123 V177 L247 149 Z" fill="#22d3ee" fill-opacity="0.55"/>
+<path d="M359 95 L303 123 V177 L359 149 Z" fill="#22d3ee" fill-opacity="0.3"/>
+<path d="M303 67 L359 95 L303 123 L247 95 Z" fill="#22d3ee"/>
+<text x="303" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#07111d" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">2</text></g>
+<text x="303" y="218" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Validate</text>
+<text x="303" y="244" text-anchor="middle" font-size="15" fill="#a9bbd3" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Check every row</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3s" begin="-1.6s" repeatCount="indefinite"/>
+<path d="M445 95 L501 123 V177 L445 149 Z" fill="#2dd4bf" fill-opacity="0.55"/>
+<path d="M557 95 L501 123 V177 L557 149 Z" fill="#2dd4bf" fill-opacity="0.3"/>
+<path d="M501 67 L557 95 L501 123 L445 95 Z" fill="#2dd4bf"/>
+<text x="501" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#07111d" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">3</text></g>
+<text x="501" y="218" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Store</text>
+<text x="501" y="244" text-anchor="middle" font-size="15" fill="#a9bbd3" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">SQLite + SQLAlchemy</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3s" begin="-1.2s" repeatCount="indefinite"/>
+<path d="M643 95 L699 123 V177 L643 149 Z" fill="#fbbf24" fill-opacity="0.55"/>
+<path d="M755 95 L699 123 V177 L755 149 Z" fill="#fbbf24" fill-opacity="0.3"/>
+<path d="M699 67 L755 95 L699 123 L643 95 Z" fill="#fbbf24"/>
+<text x="699" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#07111d" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">4</text></g>
+<text x="699" y="218" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Detect</text>
+<text x="699" y="244" text-anchor="middle" font-size="15" fill="#a9bbd3" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">6 defensive rules</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3s" begin="-0.8s" repeatCount="indefinite"/>
+<path d="M841 95 L897 123 V177 L841 149 Z" fill="#a78bfa" fill-opacity="0.55"/>
+<path d="M953 95 L897 123 V177 L953 149 Z" fill="#a78bfa" fill-opacity="0.3"/>
+<path d="M897 67 L953 95 L897 123 L841 95 Z" fill="#a78bfa"/>
+<text x="897" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#07111d" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">5</text></g>
+<text x="897" y="218" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Visualize</text>
+<text x="897" y="244" text-anchor="middle" font-size="15" fill="#a9bbd3" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Streamlit + Plotly</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3s" begin="-0.4s" repeatCount="indefinite"/>
+<path d="M1039 95 L1095 123 V177 L1039 149 Z" fill="#f472b6" fill-opacity="0.55"/>
+<path d="M1151 95 L1095 123 V177 L1151 149 Z" fill="#f472b6" fill-opacity="0.3"/>
+<path d="M1095 67 L1151 95 L1095 123 L1039 95 Z" fill="#f472b6"/>
+<text x="1095" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#07111d" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">6</text></g>
+<text x="1095" y="218" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Report</text>
+<text x="1095" y="244" text-anchor="middle" font-size="15" fill="#a9bbd3" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">CSV + PDF</text></svg>

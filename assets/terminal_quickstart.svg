@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 276" width="1200" height="276" role="img" aria-label="Animated Quick Start Terminal">
+  <defs>
+    <clipPath id="cmd1">
+      <rect x="34" y="66" width="0" height="28">
+        <animate attributeName="width" values="0;950;950" keyTimes="0;0.18;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="cmd2">
+      <rect x="34" y="102" width="0" height="28">
+        <animate attributeName="width" values="0;0;950;950" keyTimes="0;0.20;0.42;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="cmd3">
+      <rect x="34" y="138" width="0" height="28">
+        <animate attributeName="width" values="0;0;950;950" keyTimes="0;0.44;0.64;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="cmd4">
+      <rect x="34" y="182" width="0" height="60">
+        <animate attributeName="width" values="0;0;1120;1120" keyTimes="0;0.66;0.82;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="276" rx="16" fill="#0B121B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="44" rx="16" fill="#131F2B"/>
+  <rect x="0" y="28" width="1200" height="16" fill="#131F2B"/>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#334155" stroke-width="1"/>
+
+  <circle cx="28" cy="22" r="6" fill="#FF647C"/>
+  <circle cx="50" cy="22" r="6" fill="#FFB454"/>
+  <circle cx="72" cy="22" r="6" fill="#36D6A0"/>
+  <text x="104" y="27" fill="#94A3B8" font-size="13" font-weight="600" font-family="Consolas, 'Courier New', monospace">
+    powershell — SECUREVISION Quick Launch
+  </text>
+
+  <!-- Line 1 -->
+  <g clip-path="url(#cmd1)">
+    <text x="36" y="86" font-size="16.5" font-family="Consolas, 'Courier New', monospace">
+      <tspan fill="#20D6C7" font-weight="700">PS&gt;</tspan>
+      <tspan fill="#F1F5F9"> git clone https://github.com/Sabra-Barkat/SECUREVISION.git &amp;&amp; cd SECUREVISION</tspan>
+    </text>
+  </g>
+
+  <!-- Line 2 -->
+  <g clip-path="url(#cmd2)">
+    <text x="36" y="122" font-size="16.5" font-family="Consolas, 'Courier New', monospace">
+      <tspan fill="#20D6C7" font-weight="700">PS&gt;</tspan>
+      <tspan fill="#F1F5F9"> python -m venv .venv ; .\.venv\Scripts\activate ; pip install -r requirements.txt</tspan>
+    </text>
+  </g>
+
+  <!-- Line 3 -->
+  <g clip-path="url(#cmd3)">
+    <text x="36" y="158" font-size="16.5" font-family="Consolas, 'Courier New', monospace">
+      <tspan fill="#20D6C7" font-weight="700">PS&gt;</tspan>
+      <tspan fill="#9B8CFF" font-weight="700"> streamlit run app.py</tspan>
+    </text>
+  </g>
+
+  <!-- Output lines -->
+  <g clip-path="url(#cmd4)">
+    <text x="36" y="204" fill="#36D6A0" font-size="15.5" font-weight="600" font-family="Consolas, 'Courier New', monospace">
+      ✔ SQLite initialized (securevision.db) • 12 default settings seeded
+    </text>
+    <text x="36" y="232" fill="#67E8F9" font-size="15.5" font-family="Consolas, 'Courier New', monospace">
+      ➜ Obsidian Cyber SOC Dashboard running at http://localhost:8501
+    </text>
+  </g>
+
+  <!-- Blinking prompt -->
+  <rect x="36" y="246" width="10" height="3" rx="1" fill="#20D6C7">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>

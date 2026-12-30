@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="SECUREVISION animated cyber footer">
+  <defs>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#20D6C7" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#9B8CFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#20D6C7" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9B8CFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#20D6C7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9B8CFF" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="1200" height="130" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="130" rx="16" fill="#0B121B" stroke="#334155" stroke-width="1.2"/>
+
+  <g clip-path="url(#footerClip)">
+    <path d="M0 78 Q 300 42, 600 78 T 1200 78 T 1800 78 T 2400 78 V 130 H 0 Z" fill="url(#wave1)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 88 Q 300 116, 600 88 T 1200 88 T 1800 88 T 2400 88 V 130 H 0 Z" fill="url(#wave2)">
+      <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="11s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <text x="600" y="50" text-anchor="middle" fill="#F1F5F9" font-size="16" font-weight="700" letter-spacing="2" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    SECUREVISION • DEFENSIVE CYBERSECURITY ANALYTICS
+  </text>
+  <text x="600" y="76" text-anchor="middle" fill="#94A3B8" font-size="13" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    Built with Python • Streamlit • Pandas • SQLite • Plotly • ReportLab
+  </text>
+</svg>
